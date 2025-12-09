@@ -45,17 +45,17 @@
 # Loop Ends. The final "2B" is still in the memory but hasn't been added to the result string yet. You need one final append after the loop.
 
 
-# raw = input()
-# compressed = ""
-# counter = 1
-# for i in range(1,len(raw)):
-#     if raw[i] == raw[i-1]:
-#         counter += 1
-#     else:
-#         compressed += str(counter) + raw[i-1]
-#         counter = 1
-# compressed += str(counter) + raw[-1]
-# print(compressed)
+raw = input()
+compressed = ""
+counter = 1
+for i in range(1,len(raw)):
+    if raw[i] == raw[i-1]:
+        counter += 1
+    else:
+        compressed += str(counter) + raw[i-1]
+        counter = 1
+compressed += str(counter) + raw[-1]
+print(compressed)
 
 
 
